@@ -11,7 +11,6 @@
     - [1.0.7. Problèmes rencontrés](#107-problèmes-rencontrés)
     - [1.0.8. UML](#108-uml)
 
-> Groupe I3 (Yanis El Khabbouzi, Vincent Adriaenssens, Yannis Devos, Nathan Marquis)
 
 # 1. KFIND - Algorithme de classification par plus proches voisins-
 
@@ -107,3 +106,5 @@ Exécuter le fichier (`Main`)
 ![UML Enums](./res/images/enums.png)
 - UML Models
 ![UML Model](./res/images/model.png)
+
+> Groupe I3 (Yanis El Khabbouzi, Vincent Adriaenssens, Yannis Devos, Nathan Marquis)
